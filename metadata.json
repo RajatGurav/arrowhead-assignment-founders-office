@@ -1,0 +1,5 @@
+{
+  "name": "Arrowhead BFSI Targeter",
+  "description": "A strategic prioritization tool that identifies, ranks, and analyzes the top 25 BFSI companies in India for B2B targeting using Gemini AI.",
+  "requestFramePermissions": []
+}
